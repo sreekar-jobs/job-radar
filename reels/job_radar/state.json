@@ -1,11 +1,11 @@
 {
  "running": false,
- "started": "2026-12-02T03:12:43.311736+05:30",
- "progress": "Done: 1219 open, 2 guaranteed-test, 151 new today",
- "last_run": "2026-12-02T03:35:27.914953+05:30",
+ "started": "2026-12-03T08:19:05.318452+05:30",
+ "progress": "Done: 1250 open, 4 guaranteed-test, 151 new today",
+ "last_run": "2026-12-03T08:43:28.631217+05:30",
  "counts": {
-  "open": 1219,
-  "tier1": 2,
+  "open": 1250,
+  "tier1": 4,
   "new_today": 151
  },
  "watch_hash": {
