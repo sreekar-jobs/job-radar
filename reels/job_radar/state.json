@@ -1,12 +1,12 @@
 {
  "running": false,
- "started": "2026-12-24T16:15:33.181788+05:30",
- "progress": "Done: 1229 open, 3 guaranteed-test, 141 new today",
- "last_run": "2026-12-24T16:37:56.916148+05:30",
+ "started": "2026-12-25T16:24:35.680051+05:30",
+ "progress": "Done: 1159 open, 3 guaranteed-test, 81 new today",
+ "last_run": "2026-12-25T16:48:08.488238+05:30",
  "counts": {
-  "open": 1229,
+  "open": 1159,
   "tier1": 3,
-  "new_today": 141
+  "new_today": 81
  },
  "watch_hash": {
   "https://careers.wipro.com/elite": "f4a9555607a649be489dce789aec0a3840776815",
