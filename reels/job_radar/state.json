@@ -1,15 +1,15 @@
 {
  "running": false,
- "started": "2026-12-27T16:05:34.704903+05:30",
- "progress": "Done: 1068 open, 7 guaranteed-test, 74 new today",
- "last_run": "2026-12-27T16:36:29.327368+05:30",
+ "started": "2026-12-28T17:31:15.469666+05:30",
+ "progress": "Done: 1115 open, 7 guaranteed-test, 102 new today",
+ "last_run": "2026-12-28T17:54:34.652821+05:30",
  "counts": {
-  "open": 1068,
+  "open": 1115,
   "tier1": 7,
-  "new_today": 74
+  "new_today": 102
  },
  "watch_hash": {
   "https://careers.wipro.com/elite": "f4a9555607a649be489dce789aec0a3840776815",
-  "https://careers.techmahindra.com/": "f77c1517136caf921268f60a1157d0ffc5537028"
+  "https://careers.techmahindra.com/": "bfb48b40726b9eb906f48c49520842f0796aaa0d"
  }
 }
